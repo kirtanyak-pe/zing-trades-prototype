@@ -1,9 +1,5 @@
-# Zing Trades — prototype
+# Moved
 
-Clickable prototype of Zing Trades: login, home, creator profile, your profile, leaderboard and profile setup.
-The panel on the left switches screens, user types and states.
+The Zing Trades prototype now lives at https://lemonnade-design.github.io/zing-trades-prototype/
 
-**Live:** https://lemonnade-design.github.io/zing-trades-prototype/
-
-This repo holds only the built single-file site (`index.html`). It's published from the prototype project with
-`npm run deploy`.
+Every page here redirects there, keeping the path, query and hash (old shared links open the same screen).
